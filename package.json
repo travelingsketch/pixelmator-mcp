@@ -1,0 +1,26 @@
+{
+  "name": "pixelmator-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for inspecting, editing, and visually verifying open Pixelmator Pro projects via JXA/AppleScript.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "pixelmator-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "check": "tsc --noEmit",
+    "test": "npm run build && node --test test/unit/*.test.mjs",
+    "test:integration": "npm run build && node --test test/integration/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0"
+  }
+}
